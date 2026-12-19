@@ -1,5 +1,6 @@
 import json
 import math
+import subprocess
 
 """
 Rocket Mass Heater Vehicle Calculator - Validated Config Comparison
